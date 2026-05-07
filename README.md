@@ -183,3 +183,13 @@ sudo lpadmin -p Canon_G3410_raw -E -v socket://<PRINTER_IP>:9100 -m everywhere
 ---
 
 Goal of this repository: provide a practical, maintainable macOS printing path for Canon G3410 and related G3000-family models.
+
+- `canon-g3410`
+- `canon-g3000`
+- `canon-g3010`
+- `macos-printer-driver`
+- `airprint`
+- `ipp`
+- `cups`
+- `printer-setup`
+- `network-printer`
